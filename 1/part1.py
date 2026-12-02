@@ -7,6 +7,6 @@ with open("input.txt", "r") as file:
     numbers = [int(line) for line in lines]
 
     counter = Counter(numbers)
-    values = [v[0] for v in counter.most_common()[:3]]
+    values = [v[0] for v in counter.most_common(3)]
 
     print(prod(values))
